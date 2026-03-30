@@ -6,7 +6,7 @@ int IN2 = 7;
 int ENB = 10; // Right motor speed (PWM)
 int IN3 = 8; // Right motor direction
 int IN4 = 9;
-
+ 
 // IR Sensor Pins
 int leftSensor = 2;
 int rightSensor = 3;
